@@ -9,6 +9,8 @@ Turn the procedures, policies and manuals your company already has into training
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenAcademy)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/employee-training?utm_source=github&utm_medium=readme&utm_campaign=OpenAcademy): working internal apps you add to your workspace and adapt to your business.
+
 ## See it in action
 
 Conceptual UI illustrations of the app's main capabilities, with fictional example data. Open an image to see the details.
