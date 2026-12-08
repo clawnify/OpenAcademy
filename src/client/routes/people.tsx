@@ -46,7 +46,7 @@ export function PeoplePage() {
         }
       />
       <div className="grid md:grid-cols-[240px_1fr]">
-        <aside className="border-b border-border p-3 md:min-h-[calc(100vh-3.5rem)] md:border-b-0 md:border-r" aria-label="Groups">
+        <aside className="border-b border-border p-3 md:min-h-[calc(100vh-2.5rem)] md:border-b-0 md:border-r" aria-label="Groups">
           <p className="px-2 pb-1 text-[0.8125rem] font-medium text-muted-foreground">Groups</p>
           <GroupRow label="Everyone" active={!groupId} onClick={() => { setGroupId(""); setPage(1); }} />
           {groups.map((g) => (
